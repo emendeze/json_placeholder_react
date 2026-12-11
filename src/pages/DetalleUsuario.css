@@ -121,3 +121,16 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.detalle-post-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.detalle-post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.detalle-volver {
+  border-radius: var(--radius-full);
+}

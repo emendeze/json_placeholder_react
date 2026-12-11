@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Newsreader:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
 *,
 *::before,
 *::after {
@@ -10,8 +12,16 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-body);
-  line-height: 1.5;
+  line-height: 1.6;
   min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.25;
 }
 
 img,
@@ -44,14 +54,15 @@ button {
   justify-content: center;
   gap: var(--space-xs);
   min-height: 44px;
-  padding: var(--space-sm) var(--space-md);
+  padding: var(--space-sm) var(--space-lg);
   border: 1px solid transparent;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-full);
   background-color: var(--color-primary);
   color: var(--color-on-primary);
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
 }
 
 button:hover:not(:disabled) {
@@ -61,6 +72,11 @@ button:hover:not(:disabled) {
 button:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent-bg);
+  outline-offset: 2px;
 }
 
 .container {
@@ -73,5 +89,14 @@ button:disabled {
 @media (min-width: 768px) {
   .container {
     padding-inline: var(--space-lg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation-duration: 0.01ms !important;
   }
 }

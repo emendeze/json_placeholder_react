@@ -63,3 +63,16 @@
     padding: var(--space-lg);
   }
 }
+
+.user-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.user-card-boton {
+  border-radius: var(--radius-full);
+}

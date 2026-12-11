@@ -1,27 +1,35 @@
 :root {
   /* Colores */
-  --color-primary: #4F46E5;
-  --color-primary-hover: #4338CA;
+  --color-primary: #9F3C16;
+  --color-primary-hover: #823111;
   --color-on-primary: #FFFFFF;
-  --color-bg: #F8FAFC;
+  --color-bg: #FFF8F4;
   --color-surface: #FFFFFF;
-  --color-text: #0F172A;
-  --color-text-muted: #475569;
-  --color-border: #E2E8F0;
-  --color-success: #15803D;
-  --color-success-bg: #DCFCE7;
+  --color-surface-soft: #FFF1E6;
+  --color-nav-bg: #F9EBE0;
+  --color-text: #211A14;
+  --color-text-muted: #5A4A42;
+  --color-border: #EAD5CF;
+  --color-accent: #2C694E;
+  --color-accent-bg: #AEEECB;
+  --color-accent-soft: #DEF8EA;
+  --color-amber: #A5542B;
+  --color-success: #2C694E;
+  --color-success-bg: #DEF8EA;
   --color-error: #B91C1C;
   --color-error-bg: #FEE2E2;
-  --color-info: #1D4ED8;
-  --color-info-bg: #DBEAFE;
+  --color-info: #823111;
+  --color-info-bg: #FFF1E6;
 
   /* Radios */
-  --radius-sm: 6px;
-  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
   --radius-full: 9999px;
 
   /* Sombras */
-  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.1);
+  --shadow-card: 0 2px 8px rgba(159, 60, 22, 0.08);
+  --shadow-hover: 0 8px 24px rgba(159, 60, 22, 0.15);
 
   /* Espaciados */
   --space-xs: 4px;
@@ -32,5 +40,7 @@
   --space-2xl: 48px;
 
   /* Tipografía */
-  --font-body: system-ui, sans-serif;
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 }

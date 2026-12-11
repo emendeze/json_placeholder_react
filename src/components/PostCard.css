@@ -1,0 +1,81 @@
+.post-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-width: 0;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-md);
+}
+
+.post-card-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.post-card-usuario {
+  align-self: flex-start;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  background-color: var(--color-info-bg);
+  color: var(--color-info);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.post-card-titulo {
+  color: var(--color-text);
+  font-size: 1.15rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.post-card-texto {
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.post-card-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+.post-card-btn {
+  flex: 1 1 120px;
+}
+
+.post-card-btn-editar {
+  background-color: var(--color-bg);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.post-card-btn-editar:hover:not(:disabled) {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.post-card-btn-eliminar {
+  background-color: var(--color-error-bg);
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+
+.post-card-btn-eliminar:hover:not(:disabled) {
+  background-color: var(--color-error);
+  color: var(--color-on-primary);
+}
+
+@media (min-width: 640px) {
+  .post-card {
+    padding: var(--space-lg);
+  }
+}

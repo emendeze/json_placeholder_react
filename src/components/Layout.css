@@ -1,0 +1,17 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-main {
+  flex: 1;
+  min-width: 0;
+  padding-block: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .layout-main {
+    padding-block: var(--space-xl);
+  }
+}

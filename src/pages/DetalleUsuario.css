@@ -1,0 +1,123 @@
+.detalle-usuario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.detalle-navegacion {
+  display: flex;
+  align-items: center;
+}
+
+.detalle-volver {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.detalle-volver:hover {
+  background-color: var(--color-bg);
+  border-color: var(--color-primary);
+  text-decoration: none;
+}
+
+.detalle-perfil {
+  min-width: 0;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-md);
+}
+
+.detalle-nombre {
+  color: var(--color-text);
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-bottom: var(--space-md);
+  overflow-wrap: anywhere;
+}
+
+.detalle-datos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-sm);
+}
+
+.detalle-dato {
+  color: var(--color-text-muted);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.detalle-etiqueta {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.detalle-publicaciones {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.detalle-subtitulo {
+  color: var(--color-text);
+  font-size: 1.35rem;
+}
+
+.detalle-publicaciones-lista {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.detalle-post-card {
+  min-width: 0;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-md);
+}
+
+.detalle-post-titulo {
+  color: var(--color-text);
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin-bottom: var(--space-sm);
+  overflow-wrap: anywhere;
+}
+
+.detalle-post-cuerpo {
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .detalle-perfil,
+  .detalle-post-card {
+    padding: var(--space-lg);
+  }
+
+  .detalle-datos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm) var(--space-lg);
+  }
+}
+
+@media (min-width: 960px) {
+  .detalle-publicaciones-lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

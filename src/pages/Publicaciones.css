@@ -1,0 +1,33 @@
+.publicaciones {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.publicaciones-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.publicaciones-titulo {
+  color: var(--color-text);
+  font-size: 1.75rem;
+}
+
+.publicaciones-subtitulo {
+  color: var(--color-text-muted);
+}
+
+.publicaciones-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .publicaciones-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

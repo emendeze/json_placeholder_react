@@ -1,0 +1,102 @@
+.inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: var(--space-lg);
+}
+
+.inicio-card {
+  width: 100%;
+  max-width: 680px;
+  min-width: 0;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.inicio-titulo {
+  color: var(--color-text);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+  overflow-wrap: anywhere;
+}
+
+.inicio-descripcion {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-xl);
+  overflow-wrap: anywhere;
+}
+
+.inicio-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.inicio-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-sm);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.inicio-boton:hover {
+  text-decoration: none;
+}
+
+.inicio-boton-primario {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.inicio-boton-primario:hover {
+  background-color: var(--color-primary-hover);
+  color: var(--color-on-primary);
+}
+
+.inicio-boton-secundario {
+  background-color: var(--color-bg);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.inicio-boton-secundario:hover {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+@media (min-width: 640px) {
+  .inicio {
+    padding-block: var(--space-2xl);
+  }
+
+  .inicio-card {
+    padding: var(--space-2xl);
+  }
+
+  .inicio-titulo {
+    font-size: 2.25rem;
+  }
+
+  .inicio-acciones {
+    flex-direction: row;
+  }
+
+  .inicio-boton {
+    width: auto;
+  }
+}
